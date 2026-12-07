@@ -1,0 +1,10 @@
+{
+"name": "Bandidos Sur — Calistenia",
+"short_name": "Bandidos Sur",
+"description": "Plataforma Oficial de Calistenia & Entrenamiento",
+"start_url": "./index.html",
+"display": "standalone",
+"background_color": "#09090b",
+"theme_color": "#f97316",
+"orientation": "portrait"
+}
